@@ -6,7 +6,7 @@ I live as a nomad, based in 🇦🇪 Dubai and travelling across Asia most of th
 
 Off the keyboard I take [travel photos](https://photo.ubbe.dev) 📸
 
-More at [julek.co](https://www.julek.co) · hi@julek.co
+More at [julek.co](https://www.julek.co) · [LinkedIn](https://www.linkedin.com/in/lluia) · hi@julek.co
 
 <img src="./images/logos.png" aria-label="Tech logos" height="70" />
 
