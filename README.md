@@ -1,4 +1,4 @@
-## Hey, I'm Luis 🪴
+## Hey, I'm Lluis 🪴
 
 Software engineer from Barcelona <img src="./images/sun.png" width="15" aria-label="Sun icon" /> with 10+ years in TypeScript, React and Node.js. I work AI-first: agents write much of the code, while I own the design and review every line, so small, well-tested apps ship in days instead of months.
 
